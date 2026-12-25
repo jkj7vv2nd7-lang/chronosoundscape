@@ -1,0 +1,13 @@
+{
+  "name": "ChronoSoundscape Studio MAX",
+  "short_name": "ChronoSound",
+  "description": "環境音と対位法の織り機。モチーフを織り込んでMIDIに書き出せます。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1026",
+  "theme_color": "#0b1026",
+  "icons": [
+    { "src": "cs_icon_180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "cs_icon_512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+  ]
+}
